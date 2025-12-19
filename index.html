@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery APP</title>
+    <link rel="stylesheet" href="styelsheet.css">
+</head>
+<body>
+
+<header>
+    <h1>Image Gallery</h1>
+    <p>Filterable Grid Gallery with Zoom & Lightbox</p>
+</header>
+
+<!-- Filter Buttons -->
+<div class="filters">
+    <button data-category="all">All</button>
+    <button data-category="nature">Nature</button>
+    <button data-category="city">City</button>
+    <button data-category="landscape">Landscape</button>
+</div>
+
+<!-- Gallery -->
+<section class="gallery">
+    <!-- Nature -->
+    <div class="gallery-item" data-category="nature">
+        <img src="https://picsum.photos/id/1015/400/300" alt="Nature 1">
+        <div class="caption">Nature 1</div>
+        <div class="zoom-btn">+</div>
+    </div>
+    <div class="gallery-item" data-category="nature">
+        <img src="https://picsum.photos/id/1016/400/300" alt="Nature 2">
+        <div class="caption">Nature 2</div>
+        <div class="zoom-btn">+</div>
+    </div>
+    <div class="gallery-item" data-category="nature">
+        <img src="https://picsum.photos/id/1020/400/300" alt="Nature 3">
+        <div class="caption">Nature 3</div>
+        <div class="zoom-btn">+</div>
+    </div>
+    <div class="gallery-item" data-category="nature">
+        <img src="https://picsum.photos/id/1024/400/300" alt="Nature 4">
+        <div class="caption">Nature 4</div>
+        <div class="zoom-btn">+</div>
+    </div>
+
+    <!-- City -->
+    <div class="gallery-item" data-category="city">
+        <img src="https://picsum.photos/id/1011/400/300" alt="City 1">
+        <div class="caption">City 1</div>
+        <div class="zoom-btn">+</div>
+    </div>
+    <div class="gallery-item" data-category="city">
+        <img src="https://picsum.photos/id/1012/400/300" alt="City 2">
+        <div class="caption">City 2</div>
+        <div class="zoom-btn">+</div>
+    </div>
+    <div class="gallery-item" data-category="city">
+        <img src="https://picsum.photos/id/1013/400/300" alt="City 3">
+        <div class="caption">City 3</div>
+        <div class="zoom-btn">+</div>
+    </div>
+    <div class="gallery-item" data-category="city">
+        <img src="https://picsum.photos/id/1014/400/300" alt="City 4">
+        <div class="caption">City 4</div>
+        <div class="zoom-btn">+</div>
+    </div>
+
+    <!-- Landscape -->
+    <div class="gallery-item" data-category="landscape">
+        <img src="https://picsum.photos/id/1005/400/300" alt="Landscape 1">
+        <div class="caption">Landscape 1</div>
+        <div class="zoom-btn">+</div>
+    </div>
+    <div class="gallery-item" data-category="landscape">
+        <img src="https://picsum.photos/id/1006/400/300" alt="Landscape 2">
+        <div class="caption">Landscape 2</div>
+        <div class="zoom-btn">+</div>
+    </div>
+    <div class="gallery-item" data-category="landscape">
+        <img src="https://picsum.photos/id/1008/400/300" alt="Landscape 3">
+        <div class="caption">Landscape 3</div>
+        <div class="zoom-btn">+</div>
+    </div>
+    <div class="gallery-item" data-category="landscape">
+        <img src="https://picsum.photos/id/1009/400/300" alt="Landscape 4">
+        <div class="caption">Landscape 4</div>
+        <div class="zoom-btn">+</div>
+    </div>
+</section>
+
+<!-- Lightbox Overlay -->
+<div id="lightbox" class="lightbox">
+    <span class="close-btn">&times;</span>
+    <img class="lightbox-img" src="" alt="Enlarged Image">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
